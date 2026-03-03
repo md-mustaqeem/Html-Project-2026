@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+      <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>light</title>
+
+            <style>
+                  body{
+                        background-color: black;
+                  }
+                  .box{
+                        width: 400px;
+                        height: 500px;
+                        text-align: center;
+                        margin: auto;
+                  }
+            </style>
+      </head>
+      <body>
+            <div class="box">
+                  <img id="myimg" src="image/w1.png" width="300" height="400" alt=""> <br>
+                  <!-- <img id="myimg" src="image/r1.png" width="300" height="400" alt=""> -->
+                  <button onclick="clickme('on')">ON</button>
+                  <button onclick="clickme('off')">OFF</button>
+            </div>
+            
+
+            <script>
+                  // function clickme(){
+                  //       document.body.style.backgroundColor="yellow";
+                  // }
+                  // function clickme1(){
+                  //       document.body.style.backgroundColor="black";
+                  // }
+                  function clickme(state){
+                        if(state=='on')
+                        {
+                              document.body.style.backgroundColor="yellow";
+                              document.getElementById('myimg').setAttribute('src','image/r1.png');
+                        }
+                        else{
+                              document.body.style.backgroundColor="black";
+                              document.getElementById('myimg').setAttribute('src','image/w1.png');
+                        }
+                  }
+            </script>
+      </body>
+</html>

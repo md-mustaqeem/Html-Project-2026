@@ -1,0 +1,92 @@
+body{
+      background-image: url("bg1.jpg");
+}
+.headernav{
+      width: 1300px;
+      height: 50px;
+      background: #333;
+      margin:20px auto;
+}
+.headernav >ul{
+      list-style: none;
+}
+.headernav >ul >li{
+      float: left;
+}
+.headernav >ul >li:hover > a{
+      background: orangered; 
+}
+.headernav >ul >li >a{
+      display: inline-block;
+      text-align: center;
+      height: 12px;
+      padding: 19px;
+      line-height: 12px;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      text-decoration: none;
+}
+.active{
+      background: orangered;
+}
+.logo{
+      background-image: url("logo2.png");
+      background-repeat: no-repeat;
+      background-size: 40px 40px;
+      background-position: 0px center;
+}
+.menu{
+      position: relative;
+}
+.menu > li:hover > .drop{
+      display: block;
+}
+.drop{
+      width: 180px;
+      position: absolute;
+      top: 50px;
+      list-style: none;
+      padding-left: 0px;
+      display: none;
+}
+.drop >li{
+      position: relative;
+}
+.drop >li >a{
+      height: 60px;
+      background: #333;
+      display: block;
+      color: white;
+      text-decoration: none;
+      line-height: 60px;
+      padding-left: 40px;
+}
+.menu > li > .drop > li a:hover{
+      background: orangered; 
+      font-family: Arial, Helvetica, sans-serif;
+}
+.drop > li:hover > .rightside{
+      display: block;
+}
+.menu li:hover > a{
+      background: orangered; 
+      color: white;
+
+}
+.rightside{
+      width: 180px;
+      background: #333;
+      position: absolute;
+      top: 0px;
+      right: -220px;
+      display: none;
+}
+.rightside > li > a{
+      height: 60px;
+      background: #333;
+      display: block;
+      color: white;
+      text-decoration: none;
+      line-height: 60px;
+      padding-left: 40px;
+}

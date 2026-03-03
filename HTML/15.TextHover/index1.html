@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+      <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Document</title>
+
+            <style>
+                  body{
+                        background-color: rgba(0, 0, 0, 0.542);
+                  }
+                  .myform table{
+                        width: 30%;
+                  }
+                  .myform input:not(.myform input[type="submit"]),.myform textarea{
+                        background-color: black;width: 100%;
+                        
+                  }
+                  .myform input:focus,.myform textarea:focus{
+                        outline: none;
+                  }
+                  input,textarea{
+                        color: white;
+                  }
+                  .input1{
+                        height: 25px;
+                  }
+                  .input2{
+                        height: 40px;
+                  }
+                  .input3{
+                        height: 100px;
+                  }
+                  .input4{
+                        height: 35px;
+                        width: 100px;
+                        color: black;
+                        padding-right: 100px !important;
+                        
+                  }
+                  .error{
+                        color: red;
+                  }
+            </style>
+
+      </head>
+      <body>
+            <form action="" class="myform" onsubmit="mySubmit()">
+                  <table cellspacing="10">
+                        <tr>
+                              <td>
+                                    <input class="input1" type="text" placeholder="Name" name="fname">
+                                    <span class="error" id="er"></span>
+                              </td>
+                              <td>
+                                    <input class="input1"  type="email" placeholder="Email" id="em">
+                                    <span class="error"></span>
+                              </td>
+                        </tr>
+                        <tr>
+                              <td colspan="2">
+                                    <input class="input2"  type="text" placeholder="Subject" name="subject">
+                                    <span class="error"></span>
+                              </td>
+                        </tr>      
+                        <tr>
+                              <td colspan="2">
+                                    <input class="input3"  name="" id="" placeholder="Comment" name="comment">
+                                    <span class="error"></span>
+                              </td>
+                        </tr>      
+                        <tr>
+                              <td colspan="2">
+                                    <input class="input4" type="submit" value="Send Message" style="float:right;">
+                              </td>
+                        </tr>      
+                  </table>                 
+            </form>  
+            
+            <script>
+                  function mySubmit(){
+                        
+                                                                                          // quarySelector ka use kiya hia
+                        var n = document.querySelector('input[name="fname"]').value;
+
+                                                                                          // id ka use kiya gaya hai
+                        var e = document.getElementById('em').value;
+                        var s = document.querySelector('input[name="subject"]').value;
+                        let c = document.querySelector('[name="comment"]').value;
+                      
+                        alert(n);
+                        alert(e);                     
+                        alert(s);                      
+                        alert(c);
+
+                        // if(n ==''){
+                        //      document.getElementById('er').innerHTML = 'Please enter your name';
+                        // }
+
+
+
+
+                        // return false;
+                  }
+                 
+            </script>
+            
+      </body>
+</html>

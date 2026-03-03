@@ -1,0 +1,60 @@
+.tab{
+      width: 600px;
+      margin: 25px auto;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: rgb(138, 127, 149);
+}
+.tab thead{
+      height: 40px;
+      display: block;
+}
+.tab tbody{
+      height: 450px;
+      background-color: rgb(138, 127, 149);
+      display: block;
+}
+.tab tfoot{
+      height: 40px;
+      display: block; 
+     
+}
+.tab tfoot button{
+      height: 35px !important;
+      width: 100px;
+      border-radius: 10px;
+}
+.common{
+      height: 40px;
+      width: 100px;
+      line-height: 40px;
+      color: white;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      text-shadow: 2px 2px 5px rgba(54, 51, 51, 0.5);
+}
+.common1{
+      height: 40px;
+      width: 100px;
+      text-align: center;
+      color: white;
+}
+.common2{
+      height: 40px;
+      width: 100px;
+      text-align: center;
+}
+.green{
+      background-image: -webkit-linear-gradient(top, rgb(32, 37, 30) ,rgb(125, 150, 88));
+ }
+ .sky{
+      background-image: -webkit-linear-gradient(top, rgb(67, 17, 92) ,rgb(157, 95, 219));
+ }
+ .orange{
+      background-image: -webkit-linear-gradient(top, rgb(201, 109, 29) ,rgb(163, 118, 89));
+ }
+ .black{
+      background-image: -webkit-linear-gradient(top, rgb(27, 130, 214) ,rgb(135, 206, 214));
+ }
+ .yellow{
+      background-image: -webkit-linear-gradient(top, rgb(175, 124, 164) ,rgb(179, 172, 186));
+ }

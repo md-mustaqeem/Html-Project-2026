@@ -1,0 +1,13 @@
+header{
+      height: 80px;
+}
+.mainbody{
+      height: 1000px; 
+}
+footer{
+      height: 150px; 
+}
+.btr{
+      border: dotted;
+      border: 2px solid rgb(190, 190, 190); 
+}

@@ -1,0 +1,18 @@
+.divcontainer{
+      height: 700px;
+      border: 1px solid red;
+}
+.firstrowdiv{
+      height: 100px;
+      background-color: blue;
+}
+.firstcoldiv,.secondcoldiv{
+      border: dotted;
+}
+.secondrowdiv{
+      height: 100px;
+      background-color: gray;
+}
+.firstcoldiv{
+      height: 100px;
+}

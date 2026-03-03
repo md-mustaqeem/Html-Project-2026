@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+ <head>
+ <title>Registration Form</title>
+<style>
+ form div {
+ margin-bottom: 1em;
+ }
+div.submit input {
+margin-left: 165px;
+ }
+ label.field {
+ display: block;
+ float: left;
+ margin-right: 15px;
+ width: 150px;
+ text-align: right;
+ }
+ label.required {
+ font-weight: bold;
+ }
+</style>
+ </head>
+ <body>
+ <h1>Registration Form</h1>
+ <form action="/register" method="post"
+enctype="multipart/form-data">
+<div>
+<label class="required field" for="name">Name</label>
+<input id="name">
+</div>
+<div>
+<label class="required field">Gender</label>
+<label><input type="radio" name="gender" value="male"> male</label>
+<label><input type="radio" name="gender" value="female"> female</label>
+</div>
+<div>
+<label class="required field">Operating System</label>
+<select id="os">
+<option value="windows">Windows</option>
+<option value="macos">Mac OS</option>
+<option value="linux">Linux</option>
+<option value="other">Other ...</option>
+</select>
+</div>
+<div>
+<label class="field">Toys</label>
+<label><input type="checkbox" name="toy" value="digicam"> Digital
+Camera</label>
+<label><input type="checkbox" name="toy" value="phone"> Smartphone
+</label>
+<label><input type="checkbox" name="toy" value="tablet"> Tablet</label>
+</div>
+<div>
+<label class="field" for="portrait">Portrait</label>
+<input type="file" id="portrait">
+</div>
+<div>
+<label class="field" for="bio">Mini Biography</label>
+<textarea id="bio" rows="6" cols="40"></textarea>
+</div>
+<div class="submit">
+<input type="submit" value="register">
+</div>
+ </form>
+ </body>
+</html>
